@@ -1,19 +1,19 @@
 export function ProductCard({ name, price, category, image }) {
     return (
         <div className="product-card">
-            {/*
-                Apresente os dados de um produto
-                - id : Todo produto tem um id, mas ele não precisa ser apresentado ao usuário
-                
-                Para os campos abaixo, talvez uma <div> poderá ser uma boa opção para apresentação
-                - name : Nome do produto
-                - price : Preço do produto
-                - category Categoria do produto
+        
+            <img 
+                src={image} 
+                alt={name} 
+                className="product-image" 
+            />
 
-                Utilize <img /> para apresentar uma imagem. As imagens dos produtos devem estar 
-                dentro da pasta "/src/assets/images/"
-                - image : Imagem do produto, exemplo: "/src/assets/images/produto.jpg"
-            */}
+            
+            <div className="product-info">
+                <div className="product-name">{name}</div>
+                <div className="product-category">{category}</div>
+                <div className="product-price">R$ {price}</div>
+            </div>
         </div>
     );
 }

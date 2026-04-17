@@ -12,16 +12,20 @@ export function CatalogPage() {
         ...new Set(productsData.map((product) => product.category)),
     ];
 
-    function filterProducts(search, selectedCategory) {
-        /*
-           Crie uma função para filtrar os produtos.
-           Ela deve:
-           - receber a lista de produtos, o texto de busca e a categoria selecionada
-           - retornar apenas os produtos cujo nome contenha o texto de busca
-             (comparação sem diferenciar maiúsculas/minúsculas)
-           - retornar todos os produtos quando a categoria selecionada for "Todas"
-           - retornar apenas produtos da categoria selecionada caso contrário
-       */
+function filterProducts(search, selectedCategory) {
+        return productsData.filter((product) => {
+            // 1. Filtro de Categoria: Se for "Todas", ignora o filtro. 
+            // Caso contrário, verifica se a categoria do produto é igual à selecionada.
+            const matchesCategory = 
+                selectedCategory === "Todas" || product.category === selectedCategory;
+
+            // 2. Filtro de Busca: Transforma tudo em minúsculo para ignorar o Case Sensitive.
+            const matchesSearch = 
+                product.name.toLowerCase().includes(search.toLowerCase());
+
+            // O produto só aparece se passar em ambos os filtros
+            return matchesCategory && matchesSearch;
+        });
     }
 
     const filteredProducts = filterProducts(search, selectedCategory);

@@ -1,30 +1,30 @@
 [
   {
     "id": 1,
-    "name": "Produto Exemplo",
-    "price": 90.89,
-    "category": "Categoria",
-    "image": "/src/assets/images/product.jpg"
+    "name": "Cadeira Gamer",
+    "price": 100.00,
+    "category": "Escritorio",
+    "image": "/src/assets/images/cadeira.jpg"
   },
   {
     "id": 2,
-    "name": "Produto Exemplo",
-    "price": 90.89,
-    "category": "Categoria1",
-    "image": "/src/assets/images/product.jpg"
+    "name": "Playstation 5",
+    "price": 3000.00,
+    "category": "Gamer",
+    "image": "/src/assets/images/ps5.jpg"
   },
   {
     "id": 3,
-    "name": "Produto Exemplo3",
-    "price": 90.89,
-    "category": "Categoria2",
-    "image": "/src/assets/images/product.jpg"
+    "name": "Porsche GTS",
+    "price": 800000.00,
+    "category": "Carro",
+    "image": "/src/assets/images/porsche.jpg"
   },
   {
     "id": 4,
-    "name": "Produto Exemplo4",
-    "price": 90.89,
-    "category": "Categoria2",
-    "image": "/src/assets/images/product.jpg"
+    "name": "Iphone 17",
+    "price": 14000.00,
+    "category": "Celular",
+    "image": "/src/assets/images/iphone.jpg"
   }
 ]
